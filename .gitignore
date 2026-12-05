@@ -4,6 +4,6 @@ __pycache__/
 .ipynb_checkpoints/
 data/sequences/
 models/*.joblib
-models/*.keras
+# models/*.keras
 reports/figures/
 data/raw/

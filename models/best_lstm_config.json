@@ -1,0 +1,14 @@
+{
+  "name": "lstm_128x1",
+  "units": [
+    128
+  ],
+  "dropout": 0.2,
+  "lr": 0.001,
+  "input_shape": [
+    24,
+    15
+  ],
+  "epochs": 30,
+  "batch_size": 256
+}
