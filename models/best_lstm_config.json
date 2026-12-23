@@ -1,0 +1,18 @@
+{
+  "name": "lstm_128_64_32",
+  "units": [
+    128,
+    64,
+    32
+  ],
+  "dropout": 0.2,
+  "lr": 0.001,
+  "input_shape": [
+    24,
+    15
+  ],
+  "epochs": 100,
+  "epochs_run": 75,
+  "best_epoch": 65,
+  "batch_size": 256
+}
