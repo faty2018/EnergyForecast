@@ -1,0 +1,57 @@
+{
+  "__index_version__": "v4_faiss_450_pages",
+  "data/documents/Energy_Policies_beyond_IEA_Countries_Morocco.pdf": {
+    "doc_name": "Energy_Policies_beyond_IEA_Countries_Morocco.pdf",
+    "category": "general",
+    "doc_hash": "90a5d156d17afdfc3b25c1af765dc07f787fd726790004909c3201e6b6bf2254",
+    "num_chunks": 1167
+  },
+  "data/documents/HRES-Morocco.pdf": {
+    "doc_name": "HRES-Morocco.pdf",
+    "category": "general",
+    "doc_hash": "13f0c55aa418417d666c751842b7ac07b3d2cc6d0a70f697d546009f56b8ec51",
+    "num_chunks": 478
+  },
+  "data/documents/IRENA_COU_Climate_Action_Report_2025.pdf": {
+    "doc_name": "IRENA_COU_Climate_Action_Report_2025.pdf",
+    "category": "general",
+    "doc_hash": "9357889ce0d627d9b2bdd4bf93c8cbe52745ea12a70f378cfc6c6334f65be03e",
+    "num_chunks": 344
+  },
+  "data/documents/IRENA_North_Africa_policies_finance_RE_2023.pdf": {
+    "doc_name": "IRENA_North_Africa_policies_finance_RE_2023.pdf",
+    "category": "general",
+    "doc_hash": "56c1e6abf966189d1eadbb78aa1d488126bacea7356f7fd3ca370add19058ac6",
+    "num_chunks": 366
+  },
+  "data/documents/Morocco riding the solar wave.pdf": {
+    "doc_name": "Morocco riding the solar wave.pdf",
+    "category": "general",
+    "doc_hash": "6d9a99131d781f5aac102736e4bf13892fe185907530a809c36aa089a1a5e162",
+    "num_chunks": 421
+  },
+  "data/documents/Morocco_Africa_RE_SP.pdf": {
+    "doc_name": "Morocco_Africa_RE_SP.pdf",
+    "category": "general",
+    "doc_hash": "8ceed9c898f700099db992ad7f2891845db84560a7beab91176a4e7716d6992b",
+    "num_chunks": 23
+  },
+  "data/documents/visuels/HRES-Morocco_page47.txt": {
+    "doc_name": "HRES-Morocco_page47.txt",
+    "category": "visuels",
+    "doc_hash": "f44d3cd3feef53221bab425234203ede1305aa289cedbf84ca455603369d1e0d",
+    "num_chunks": 5
+  },
+  "data/documents/visuels/IRENA_North_Africa_policies_finance_RE_2023_page30.txt": {
+    "doc_name": "IRENA_North_Africa_policies_finance_RE_2023_page30.txt",
+    "category": "visuels",
+    "doc_hash": "b765169d943b7d1773f6cdc43386c3a4cfac3881aed0a838ecd593248678923c",
+    "num_chunks": 1
+  },
+  "data/documents/visuels/IRENA_North_Africa_policies_finance_RE_2023_page44.txt": {
+    "doc_name": "IRENA_North_Africa_policies_finance_RE_2023_page44.txt",
+    "category": "visuels",
+    "doc_hash": "0a705e2f930107a0d9e354521af78127399a3b0212afc6f9f87391bfb3b40073",
+    "num_chunks": 3
+  }
+}

@@ -1,0 +1,14 @@
+## Figure 25 Daily curve demand vs Solar penetration - Morocco - Feb-2024
+For Feb 2024, net load peaks at approximately 6200 MW (hour 21), load peaks at approx 5200 MW. Solar generation and ramp values (MW) are: h7: 0, 0; h8: 13, 195; h9: 360, 20; h10: 741, 19; h11: 778, 18; h12: 779, 18; h13: 709, 18; h14: 578, 16; h15: 543, 16; h16: 363, 15; h17: 187, 26; h18: 44, 375; h19: 0, 313.
+
+## Figure 25 Daily curve demand vs Solar penetration - Morocco - Feb-2025
+For Feb 2025, net load peaks at approx 6200 MW, load at approx 5000 MW. Solar/ramp values (MW) are: h7: 0, 0; h8: 18, 143; h9: 612, 24; h10: 639, 18; h11: 659, 17; h12: 686, 16; h13: 711, 16; h14: 723, 17; h15: 716, 18; h16: 597, 18; h17: 506, 19; h18: 292, 29; h19: 59, 333; h20: 0, 287.
+
+## Figure 25 Daily curve demand vs Solar penetration - Morocco - Jun-2024
+For Jun 2024, net load peaks at approx 6400 MW, load at approx 5250 MW. Solar/ramp (MW): h8: 0, 549; h9: 214, 303; h10: 914, 130; h11: 1107, 78; h12: 1136, 70; h13: 1179, 64; h14: 1143, 56; h15: 1136, 61; h16: 1013, 66; h17: 843, 74; h18: 498, 146; h19: 144, 500; h20: 0, 383.
+
+## Figure 25 Daily curve demand vs Solar penetration - Morocco - Jun-2025
+For Jun 2025, net load peak approx 6400 MW. (Value labels below 4000 MW axis cut off/unreadable). Solar/ramp bars visible hours 8-10 and 19-21.
+
+## Figure 25 Daily curve demand vs Solar penetration - Morocco - Feb-2025
+For Feb 2025, net load peak approx 6300 MW, load approx 4950 MW. Solar/ramp (MW): h8: 24, 158; h9: 300, 22; h10: 1330, 16; h11: 1393, 15; h12: 1363, 15; h13

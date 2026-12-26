@@ -1,0 +1,17 @@
+## Table A.1 / Recent awarded renewable energy auctions in North Africa, 2010–2021
+Algeria, 2008, MW; 150 MW Solar PV awarded, bid 90 MW, converted avg price 69 USD/MWh, DZD 8,280/MWh in Oct 2019.
+Egypt, 2009, MW; 250 MW Onshore wind awarded, 47, 250 (unit unreadable).
+Egypt, 2018, MW; 200 MW Solar PV awarded, 150 MW bid, 27.5 USD/MWh.
+Morocco, 2021, 400 MW Solar PV; bid vol 333 MW, MWh: 71 USD, MAD 680 (May 2019).
+
+## Table A.1 / Morocco (continued)
+Morocco, 2018, 800 MW Solar CSP/PV hybrid, bid 800, 46 USD, MAD 450 (Nov 2016).
+Morocco, 2015, Solar PV, bid 177, 190 USD, MAD 1,620 (Sep 2012).
+Morocco, 2012, 160 MW Solar CSP, 148 USD, MAD 1,360 (Jan 2015).
+Morocco, 2013, 200 MW Solar CSP, N/A price.
+
+## Table A.1 / Tunisia (Auction Rounds 2017–2018)
+Tunisia, 2017, Solar PV, 1 MW, 70, 43 USD, TND 8,910 in Dec 2019.
+Tunisia, 2018, Solar PV, 10 MW, 70, 65.33 USD, TND 2,882 in Jun 2020.
+Tunisia, 2018, 30 MW Onshore wind, 130, 45.39 USD.
+Tunisia, 2018, 600 MW Solar PV Round 4, 70, 28.23 USD, TND 8,910 (unreadable).

@@ -1,0 +1,8 @@
+## Figure 14: Existing and planned interconnection capacity in North Africa (2026)
+- Spain-Morocco: Existing 1400 MW
+- Morocco-Algeria: Existing 400 MW, Upgrade 2400 MW
+- Algeria-Tunisia: Existing 280 MW, Upgrade 1200 MW
+- Tunisia-Libya: Existing 480 MW (partially cut off), Upgrade 750 MW (partially cut off)
+- Egypt-KSA: New 3000 MW
+- Egypt-Sudan: Existing 290 MW
+- Italy-Morocco: New 600 MW
